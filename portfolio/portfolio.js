@@ -29,10 +29,15 @@ for (const project of document.querySelectorAll(".project")) {
 
 screenshotDialog.addEventListener("close", () => activeScreenshot?.focus());
 
-function openLinkedCase() {
-  const caseStudy = [...document.querySelectorAll("details.case")]
-    .find((item) => "#" + item.id === window.location.hash);
-  if (caseStudy) caseStudy.open = true;
-}
-window.addEventListener("hashchange", openLinkedCase);
-openLinkedCase();
+
+const auditViews = document.querySelector(".audit-views");
+auditViews.addEventListener("click", (event) => {
+  const selected = event.target.closest("button[data-view]");
+  if (!selected) return;
+
+  for (const button of auditViews.querySelectorAll("button")) {
+    const isSelected = button === selected;
+    button.setAttribute("aria-pressed", String(isSelected));
+    document.getElementById(button.dataset.view).hidden = !isSelected;
+  }
+});

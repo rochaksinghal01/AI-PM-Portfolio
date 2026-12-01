@@ -11,52 +11,79 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="mast wrap">
-    <a class="identity" href="#main">Rochak Singhal</a>
+    <a class="identity" href="#main" aria-label="Rochak Singhal, home">RS<span>.</span></a>
     <nav aria-label="Portfolio">
-      <a href="#work">Case studies</a><a href="#builds">Independent builds</a><a href="#career">Experience</a>
+      <a href="#work">Selected work</a><a href="#builds">Independent builds</a><a href="#career">Experience</a>
     </nav>
     <a class="contact" href="#contact">Contact</a>
   </header>
   <main id="main">
     <section class="hero">
       <div class="wrap hero-grid">
-        <div>
-          <p class="eyebrow"><span class="dot"></span> AI Product Manager at Sentisum</p>
-          <h1>From customer signals<br>to product <em>decisions.</em></h1>
-          <p class="intro">I build enterprise AI and growth products. My work spans support quality, in-store selling, and the workflows teams rely on every day.</p>
-          <a class="primary" href="#work">Explore case studies</a>
+        <div class="hero-copy">
+          <p class="eyebrow">AI Product Manager · Sentisum</p>
+          <h1>Rochak<br>Singhal<span>.</span></h1>
+          <p class="intro">I lead product work where AI meets a real workflow: answering customer questions, helping store teams sell, and speeding up media planning.</p>
+          <a class="primary" href="#work">Explore selected work</a>
+          <div class="experience-grid">
+            <a href="#pm-career"><strong>~4 years</strong><span>Product management</span></a>
+            <a href="#earlier-career"><strong>~6 years</strong><span>Earlier business leadership</span></a>
+          </div>
         </div>
-        <aside class="hero-proof" aria-label="Featured product outcome">
-          <p class="eyebrow">Sentisum · Ask Kyo</p>
-          <p class="hero-number">86<span>%</span></p>
-          <p>of 1,080 questions answered successfully in 30 days</p>
-          <a href="#ask-kyo">See how I measured answer quality</a>
+        <aside class="audit" aria-labelledby="audit-label">
+          <div class="audit-head"><span>SENTISUM / ASK KYO</span><span>QUALITY AUDIT</span></div>
+          <h2 id="audit-label">Where the AI<br>struggled.</h2>
+          <p>Audit of 570 real customer questions</p>
+          <div class="audit-views" aria-label="Audit view">
+            <button type="button" data-view="coverage" aria-pressed="true">Coverage</button>
+            <button type="button" data-view="quality" aria-pressed="false">Answer success</button>
+          </div>
+          <div class="audit-data" id="coverage">
+            <p class="audit-number">54<span>%</span></p>
+            <p>of questions fell outside planned categories.</p>
+            <div class="bar" aria-hidden="true"><span style="--value:54%"></span></div>
+          </div>
+          <div class="audit-data" id="quality" hidden>
+            <p class="compare-label"><span>Outside planned categories</span><strong>88.6%</strong></p>
+            <div class="bar" aria-hidden="true"><span style="--value:88.6%"></span></div>
+            <p class="compare-label"><span>Within planned categories</span><strong>93%+</strong></p>
+            <div class="bar" aria-hidden="true"><span style="--value:93%"></span></div>
+          </div>
+          <a href="#ask-kyo">Read the decision this changed</a>
         </aside>
       </div>
     </section>
-    <div class="experience-strip">
-      <div class="wrap experience-grid">
-        <a href="#pm-career"><strong>~4 years</strong><span>Product management<small>Sentisum · Lenskart · The Media Ant</small></span></a>
-        <a href="#earlier-career"><strong>~6 years</strong><span>Prior business &amp; leadership experience<small>Founder’s Office · Founder</small></span></a>
-      </div>
-    </div>
-
     <section id="work" class="section wrap">
-      <h2>Product case studies</h2>
-      <div class="case-grid">
-        <details class="case" id="ask-kyo" open>
-          <summary><span class="eyebrow">Sentisum · Enterprise AI</span><span class="case-title">Can CX leaders trust an AI analyst?</span><span class="result">+40% product adoption</span></summary>
-          <div class="case-body"><h3>Problem</h3><p>CX leaders needed to ask questions about customer feedback in plain language and get dependable answers.</p><h3>What I did</h3><p>I owned Ask Kyo and defined how to measure answer quality. An audit of 570 real questions showed that 54% fell outside planned categories and had a lower success rate. I used that evidence to reprioritise the quality roadmap.</p><h3>Outcome</h3><p>86% of 1,080 questions were answered successfully over 30 days. Product adoption rose 40%.</p></div>
-        </details>
-        <details class="case" id="lenskart-handheld">
-          <summary><span class="eyebrow">Lenskart · Retail product</span><span class="case-title">Help store teams act on customer intent</span><span class="result">8% → 9.2% footfall-to-conversion</span></summary>
-          <div class="case-body"><h3>Problem</h3><p>Store associates needed to learn what a shopper wanted, recommend relevant frames and locate those frames quickly.</p><h3>What I did</h3><p>I shaped the handheld workflow around capturing intent, prioritising shoppers who needed attention, recommending frames and using RFID to locate them. Customer conversion and time to purchase guided the product decisions.</p><h3>Outcome</h3><p>Footfall-to-conversion moved from 8% to 9.2%. Average order value rose 6%.</p></div>
-        </details>
-        <details class="case" id="project-maggie">
-          <summary><span class="eyebrow">The Media Ant · RAG workflow</span><span class="case-title">Turn a media brief into a plan in minutes</span><span class="result">24 hours → 2 minutes</span></summary>
-          <div class="case-body"><h3>Problem</h3><p>Pre-sales teams assembled media plans from campaign history, brand catalogues and competitor research.</p><h3>What I did</h3><p>I built Project Maggie around a retrieval-augmented workflow that drew on those sources to generate a media plan.</p><h3>Outcome</h3><p>Response time fell from 24 hours to 2 minutes and the reported win rate rose 27%.</p></div>
-        </details>
-      </div>
+      <div class="section-heading"><h2>Selected work</h2></div>
+      <nav class="work-nav" aria-label="Jump to a case study">
+        <a href="#ask-kyo"><span>Sentisum</span><strong>Ask Kyo</strong><span>Enterprise AI evaluation</span></a>
+        <a href="#lenskart-handheld"><span>Lenskart</span><strong>Store Handheld</strong><span>Retail product &amp; growth</span></a>
+        <a href="#project-maggie"><span>The Media Ant</span><strong>Project Maggie</strong><span>RAG &amp; pre-sales automation</span></a>
+      </nav>
+      <article class="case" id="ask-kyo">
+        <header><p class="eyebrow">Sentisum · AI Product Manager</p><h3>What should we fix first in an AI analyst?</h3><p class="case-intro">Ask Kyo lets CX leaders at 18 enterprise clients ask questions about their customer feedback in plain language. I owned the product and defined how we measured answer quality.</p></header>
+        <div class="case-content">
+          <div><h4>Evidence</h4><p>I audited 570 customer questions. More than half fell outside our planned categories, where success was 88.6% compared with 93%+ for questions within those categories. The aggregate success rate would have hidden that gap.</p></div>
+          <div><h4>Roadmap decision</h4><p>I used the gap to reprioritise the quality roadmap around questions that customers were already asking. A separate Razorpay complaint exposed a specific failure: 42 of 293 follow-up questions silently used the wrong time period. I scoped and released a fix with a target of under 2% for that failure mode.</p></div>
+        </div>
+        <dl class="outcomes"><div><dt>Answer success over 30 days, across 1,080 questions</dt><dd>86%</dd></div><div><dt>Product adoption</dt><dd>+40%</dd></div></dl>
+      </article>
+      <article class="case" id="lenskart-handheld">
+        <header><p class="eyebrow">Lenskart · Product Manager</p><h3>Help store associates serve the right shopper faster.</h3><p class="case-intro">Store associates had to learn each shopper’s intent, keep up with new launches, pick relevant frames and find them on the floor. I shaped the handheld around that sequence.</p></header>
+        <div class="case-content">
+          <div><h4>Workflow decisions</h4><p>Make intent capture part of the associate’s workflow and use it to personalise frame options. Surface shopper states, such as a new walk-in or someone who has been in the store for 30+ minutes, to help associates decide whom to approach. Use RFID to show where the frame is located.</p></div>
+          <div><h4>Pilot and measurement</h4><p>Start at CMH Road, Indiranagar. The rollout plan staged expansion from the first store to 100 stores and then a broader network. Track walk-in conversion and time to purchase to see whether the experience helped shoppers complete a purchase faster.</p></div>
+        </div>
+        <dl class="outcomes"><div><dt>Walk-in to purchase conversion</dt><dd>8% → 9.2%</dd></div><div><dt>Average order value</dt><dd>+6%</dd></div></dl>
+      </article>
+      <article class="case" id="project-maggie">
+        <header><p class="eyebrow">The Media Ant · Product Manager</p><h3>Get a media plan back while the brief is still fresh.</h3><p class="case-intro">Pre-sales teams pulled from past campaigns, brand product catalogues and competitor research to respond to briefs. A response could take 24 hours.</p></header>
+        <div class="case-content">
+          <div><h4>Product decision</h4><p>I built Project Maggie around retrieval-augmented generation. The workflow used historical campaign data, brand SKUs and competitor intelligence as inputs for generating a media plan.</p></div>
+          <div><h4>Success measures</h4><p>Response time captured the operational impact. Win rate tracked the commercial outcome alongside the faster turnaround.</p></div>
+        </div>
+        <dl class="outcomes"><div><dt>Media planning response time</dt><dd>24h → 2m</dd></div><div><dt>Reported win rate change</dt><dd>+27%</dd></div></dl>
+      </article>
     </section>
 
     <section id="builds" class="build-section section">
